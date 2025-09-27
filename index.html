@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Insane Age Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1 class="title">Insane Age Calculator</h1>
+            <button id="theme-toggle" class="theme-toggle" aria-label="Toggle theme">
+                <span class="theme-icon">🌙</span>
+            </button>
+        </div>
+        <canvas id="confetti-canvas" class="confetti-canvas"></canvas>
+        <div class="calculator">
+            <div class="input-section">
+                <label for="birthdate">Enter your birth date:</label>
+                <input type="date" id="birthdate" required>
+                <button id="calculate-btn">Calculate Age</button>
+            </div>
+            <div class="result-section" id="result">
+                <div class="age-display">
+                    <h2>Your Age:</h2>
+                    <div class="age-numbers">
+                        <div class="age-item">
+                            <span class="number" id="years">0</span>
+                            <span class="unit">Years</span>
+                        </div>
+                        <div class="age-item">
+                            <span class="number" id="months">0</span>
+                            <span class="unit">Months</span>
+                        </div>
+                        <div class="age-item">
+                            <span class="number" id="days">0</span>
+                            <span class="unit">Days</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="fun-facts">
+                    <h3>Fun Facts:</h3>
+                    <ul id="facts-list">
+                        <li>You've lived approximately <span id="total-days">0</span> days!</li>
+                        <li>That's about <span id="total-hours">0</span> hours of life experience.</li>
+                        <li>You've celebrated <span id="birthdays">0</span> birthdays.</li>
+                    </ul>
+                </div>
+                <div class="additional-info">
+                    <div class="info-item">
+                        <h3>Life Progress</h3>
+                        <div class="progress-bar">
+                            <div class="progress-fill" id="progress-fill"></div>
+                        </div>
+                        <p>You've lived <span id="life-percentage">0</span>% of your expected life.</p>
+                    </div>
+                    <div class="info-item">
+                        <h3>Your Zodiac Sign</h3>
+                        <p id="zodiac">Select a birth date to see your zodiac sign.</p>
+                    </div>
+                    <div class="info-item">
+                        <h3>Next Birthday</h3>
+                        <p id="next-birthday">Select a birth date to see when your next birthday is.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
